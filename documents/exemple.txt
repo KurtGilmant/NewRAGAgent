@@ -1,0 +1,26 @@
+Les reseaux de neurones convolutifs (CNN)
+
+Les reseaux de neurones convolutifs, ou CNN (Convolutional Neural Networks), sont une classe
+d'architectures de deep learning specialisees dans le traitement de donnees structurees en grille,
+comme les images. Ils ont ete popularises par Yann LeCun dans les annees 1990 avec l'architecture
+LeNet, initialement concue pour la reconnaissance de chiffres manuscrits.
+
+Un CNN est compose de plusieurs types de couches. Les couches de convolution appliquent des filtres
+(ou noyaux) sur l'image d'entree pour detecter des motifs locaux comme des contours, des textures
+ou des formes. Chaque filtre produit une carte de caracteristiques (feature map). Les couches de
+pooling reduisent la dimension spatiale des feature maps, ce qui diminue le nombre de parametres
+et le cout de calcul. Le max pooling est la variante la plus courante. Enfin, les couches
+entierement connectees (fully connected) se trouvent en fin de reseau et servent a la classification.
+
+Les CNN ont revolutionne la vision par ordinateur. Des architectures celebres comme AlexNet (2012),
+VGG (2014), ResNet (2015) et EfficientNet (2019) ont successivement repousse les limites de la
+classification d'images sur le benchmark ImageNet. Aujourd'hui, les CNN sont utilises dans de
+nombreux domaines : la detection d'objets (YOLO, Faster R-CNN), la segmentation semantique
+(U-Net), l'imagerie medicale, la conduite autonome et meme le traitement du langage naturel
+dans certaines architectures hybrides.
+
+L'entrainement d'un CNN repose sur la retropropagation du gradient et l'optimisation par descente
+de gradient stochastique (SGD) ou ses variantes comme Adam. Le choix des hyperparametres (taille
+des filtres, nombre de couches, taux d'apprentissage, taille du batch) a un impact significatif
+sur les performances. Les techniques de regularisation comme le dropout, la batch normalization
+et l'augmentation de donnees sont couramment utilisees pour eviter le surapprentissage.
